@@ -1,0 +1,16 @@
+# Checkpoints folder and contents
+checkpoints/
+checkpoints/*
+
+# PyTorch model files
+*.pth
+*.pt
+
+# Data folder and contents
+data/
+data/*
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
